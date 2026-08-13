@@ -1,7 +1,7 @@
 import random
 import requests
 import pyodbc
-from models.product_model import ProductModel
+from models import ProductModel
 
 
 def get_db_connection():
