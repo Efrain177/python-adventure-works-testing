@@ -1,1 +1,2 @@
 from models.person_model import PersonModel
+from models.product_model import ProductModel
